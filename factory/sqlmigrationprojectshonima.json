@@ -1,0 +1,16 @@
+{
+	"name": "sqlmigrationprojectshonima",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "c2222362-a479-42b9-a53e-1e1033b40e3c",
+		"tenantId": "36c7c08e-cb24-4f35-b3d0-9bb75a60a37e"
+	}
+}

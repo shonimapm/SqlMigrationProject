@@ -1,0 +1,25 @@
+{
+	"name": "Trigger_RetailDW_Incremental",
+	"properties": {
+		"annotations": [],
+		"runtimeState": "Started",
+		"pipelines": [
+			{
+				"pipelineReference": {
+					"referenceName": "Parent Pipeline Orchestration",
+					"type": "PipelineReference"
+				}
+			}
+		],
+		"type": "ScheduleTrigger",
+		"typeProperties": {
+			"recurrence": {
+				"frequency": "Day",
+				"interval": 1,
+				"startTime": "2026-12-14T16:00:00",
+				"endTime": "2026-12-16T10:04:00",
+				"timeZone": "India Standard Time"
+			}
+		}
+	}
+}

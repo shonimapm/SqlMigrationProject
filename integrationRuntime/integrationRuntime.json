@@ -1,0 +1,7 @@
+{
+	"name": "integrationRuntime",
+	"properties": {
+		"type": "SelfHosted",
+		"description": "integration runtime for sql migration project"
+	}
+}
